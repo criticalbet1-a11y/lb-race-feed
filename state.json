@@ -1,0 +1,49 @@
+{
+ "budget": {
+  "firecrawl": {
+   "month": "2026-12",
+   "used_month": 135,
+   "day": "2026-12-05",
+   "used_day": 18,
+   "remaining": 523,
+   "used_since_check": 17,
+   "checked_at": "2026-12-05T00:23:05.771Z"
+  },
+  "microlink": {
+   "month": "2026-12",
+   "used_month": 90,
+   "day": "2026-12-05",
+   "used_day": 12
+  },
+  "scrapedo": {
+   "month": "2026-12",
+   "used_month": 138,
+   "day": "2026-12-05",
+   "used_day": 19
+  },
+  "firecrawl2": {
+   "month": "2026-12",
+   "used_month": 0,
+   "day": "2026-12-05",
+   "used_day": 0
+  }
+ },
+ "tower": {
+  "event": {
+   "wageringContestHash": "d7436d5942",
+   "finishDate": 1798761000
+  },
+  "event_at": "2026-12-05T13:02:25.952Z"
+ },
+ "last": {
+  "frogbet": "2026-12-05T15:03:15.823Z",
+  "jack": "2026-12-05T09:11:38.903Z",
+  "duckdice": "2026-12-05T15:03:39.864Z",
+  "tower-contest": "2026-12-05T15:04:02.870Z",
+  "tower-tournament": "2026-12-05T12:32:25.989Z",
+  "tower": "2026-12-05T15:04:02.870Z"
+ },
+ "jack": {
+  "paid_at": "2026-12-05T09:11:38.903Z"
+ }
+}
